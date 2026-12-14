@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>甜點菜單｜ÉCLAT Dessert</title>
+  <meta name="description" content="ÉCLAT Dessert 本季甜點菜單：慕斯蛋糕、法式塔派、閃電泡芙、馬卡龍與咖啡飲品。">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Noto+Sans+TC:wght@300;400;500&family=Noto+Serif+TC:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="curtain" aria-hidden="true"><span>ÉCLAT</span></div>
+
+  <div class="announce">
+    <p>✦ 2026 聖誕限定禮盒預購中，12/24 前門市取貨 ✦ <a href="cakes.html#gifts">立即預訂 →</a></p>
+  </div>
+
+  <header class="nav" id="nav">
+    <div class="container nav__inner">
+      <a href="index.html" class="logo" aria-label="ÉCLAT Dessert 首頁">
+        <span class="logo__main">ÉCLAT</span>
+        <span class="logo__sub">Dessert · Taipei</span>
+      </a>
+      <nav class="nav__menu" id="navMenu">
+        <a href="about.html">品牌故事</a>
+        <a href="menu.html" aria-current="page">甜點菜單</a>
+        <a href="cakes.html">蛋糕・禮盒</a>
+        <a href="journal.html">甜點日誌</a>
+        <a href="contact.html">門市資訊</a>
+        <a href="contact.html#order" class="btn btn--small">線上預訂</a>
+      </nav>
+      <button class="nav__toggle" id="navToggle" aria-label="開啟選單" aria-expanded="false"><span></span><span></span></button>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-hero">
+      <div class="page-hero__bg">
+        <img src="https://images.unsplash.com/photo-1726950189914-8fe1016eb9c7?auto=format&fit=crop&w=1800&h=1100&q=80" alt="" fetchpriority="high">
+      </div>
+      <div class="container">
+        <ol class="breadcrumb"><li><a href="index.html">首頁</a></li><li>甜點菜單</li></ol>
+        <h1><span class="page-hero__en">La Carte · Hiver 2026</span>本季甜點菜單</h1>
+        <p>每日 12:00 新鮮上架，數量有限，售完為止。點選甜點可查看食材與過敏原資訊。</p>
+      </div>
+    </section>
+
+    <section class="section section--white">
+      <div class="container">
+        <div class="tabs reveal" role="tablist" aria-label="甜點分類" data-target="#menuGrid">
+          <button class="tab is-active" data-filter="all" role="tab" aria-selected="true">全部</button>
+          <button class="tab" data-filter="cake" role="tab" aria-selected="false">慕斯蛋糕</button>
+          <button class="tab" data-filter="tart" role="tab" aria-selected="false">塔派</button>
+          <button class="tab" data-filter="petit" role="tab" aria-selected="false">泡芙・小點</button>
+          <button class="tab" data-filter="drink" role="tab" aria-selected="false">飲品</button>
+        </div>
+
+        <div class="grid-3" id="menuGrid">
+          <!-- 由 script.js 依 MENU 資料產生 -->
+        </div>
+
+        <p class="note">※ 價格含稅，店內不另收服務費。內用每人低消一份甜點或飲品。菜單依季節食材調整，實際品項以門市為準。</p>
+      </div>
+    </section>
+
+    <section class="section section--cream cta">
+      <div class="container reveal">
+        <p class="eyebrow eyebrow--center">Pour les Grandes Occasions</p>
+        <h2>需要一整個蛋糕嗎？</h2>
+        <p>生日、紀念日或婚禮，我們提供 6 吋、8 吋整模蛋糕與客製化服務。</p>
+        <div class="cta__actions">
+          <a href="cakes.html" class="btn">整模蛋糕與禮盒</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- 商品詳情 -->
+  <dialog class="modal" id="productModal" aria-labelledby="modalTitle">
+    <div class="modal__inner">
+      <button class="modal__close" aria-label="關閉">×</button>
+      <div class="modal__img"><img src="" alt=""></div>
+      <div class="modal__body">
+        <p class="card__fr" data-m="fr"></p>
+        <h3 id="modalTitle" data-m="name"></h3>
+        <span class="price" data-m="price"></span>
+        <p data-m="detail"></p>
+        <dl class="info-list">
+          <div><dt>主要食材</dt><dd data-m="ingredients"></dd></div>
+          <div><dt>過敏原</dt><dd data-m="allergens"></dd></div>
+          <div><dt>保存</dt><dd data-m="keep"></dd></div>
+        </dl>
+        <a href="contact.html#order" class="btn btn--full" data-m="order">預訂此品項</a>
+      </div>
+    </div>
+  </dialog>
+
+  <footer class="footer">
+    <div class="container footer__grid">
+      <div class="footer__brand">
+        <a href="index.html" class="logo logo--light"><span class="logo__main">ÉCLAT</span><span class="logo__sub">Dessert · Taipei</span></a>
+        <p>法式手工甜點工作室。<br>以當季風土，呈現每一口的閃耀時刻。</p>
+      </div>
+      <div>
+        <h4>探索</h4>
+        <ul>
+          <li><a href="about.html">品牌故事</a></li>
+          <li><a href="menu.html">甜點菜單</a></li>
+          <li><a href="cakes.html">蛋糕・禮盒</a></li>
+          <li><a href="journal.html">甜點日誌</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>門市</h4>
+        <ul>
+          <li>台北市大安區忠孝東路四段 216 巷 12 號</li>
+          <li>週二至週日 12:00 – 20:00</li>
+          <li><a href="tel:+886227710218">(02) 2771-0218</a></li>
+          <li><a href="contact.html">交通與預訂 →</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>電子報</h4>
+        <p>搶先收到季節新品與限定活動消息。</p>
+        <form class="newsletter" id="newsletter">
+          <input type="email" placeholder="您的 Email" aria-label="Email" required>
+          <button type="submit" aria-label="訂閱">→</button>
+        </form>
+        <div class="socials"><a href="#">Instagram</a><a href="#">Facebook</a><a href="#">LINE</a></div>
+      </div>
+    </div>
+    <div class="container footer__bottom">
+      <p>© <span id="year"></span> ÉCLAT Dessert 艾克拉甜點有限公司</p>
+      <p>Photos: Unsplash</p>
+    </div>
+  </footer>
+
+  <a href="#" class="to-top" id="toTop" aria-label="回到頂部">
+    <svg viewBox="0 0 24 24" width="18" height="18"><path d="M12 5l-7 7m7-7l7 7m-7-7v14" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+  </a>
+
+  <script src="script.js"></script>
+</body>
+</html>

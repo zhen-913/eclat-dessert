@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>甜點日誌｜ÉCLAT Dessert</title>
+  <meta name="description" content="ÉCLAT 甜點日誌：關於食材、工藝與甜點搭配的故事。">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Noto+Sans+TC:wght@300;400;500&family=Noto+Serif+TC:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="curtain" aria-hidden="true"><span>ÉCLAT</span></div>
+
+  <div class="announce">
+    <p>✦ 2026 聖誕限定禮盒預購中，12/24 前門市取貨 ✦ <a href="cakes.html#gifts">立即預訂 →</a></p>
+  </div>
+
+  <header class="nav" id="nav">
+    <div class="container nav__inner">
+      <a href="index.html" class="logo" aria-label="ÉCLAT Dessert 首頁">
+        <span class="logo__main">ÉCLAT</span>
+        <span class="logo__sub">Dessert · Taipei</span>
+      </a>
+      <nav class="nav__menu" id="navMenu">
+        <a href="about.html">品牌故事</a>
+        <a href="menu.html">甜點菜單</a>
+        <a href="cakes.html">蛋糕・禮盒</a>
+        <a href="journal.html" aria-current="page">甜點日誌</a>
+        <a href="contact.html">門市資訊</a>
+        <a href="contact.html#order" class="btn btn--small">線上預訂</a>
+      </nav>
+      <button class="nav__toggle" id="navToggle" aria-label="開啟選單" aria-expanded="false"><span></span><span></span></button>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-hero">
+      <div class="page-hero__bg">
+        <img src="https://images.unsplash.com/photo-1766238955595-a1aed45faf9a?auto=format&fit=crop&w=1800&h=1100&q=80" alt="" fetchpriority="high">
+      </div>
+      <div class="container">
+        <ol class="breadcrumb"><li><a href="index.html">首頁</a></li><li>甜點日誌</li></ol>
+        <h1><span class="page-hero__en">Le Journal</span>甜點日誌</h1>
+        <p>關於食材、工藝與餐桌的筆記。甜點之外，我們也想分享背後的故事。</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <a href="journal-cacao.html" class="feature-post reveal">
+          <div class="feature-post__img">
+            <img src="https://images.unsplash.com/photo-1781453641222-5eefaed81436?auto=format&fit=crop&w=1200&h=900&q=80" alt="可可樹上的可可果莢" loading="lazy">
+          </div>
+          <div class="feature-post__body">
+            <div class="post-meta"><span>食材</span><time datetime="2026-12-02">2026.12.02</time><span>閱讀 6 分鐘</span></div>
+            <h2>從屏東可可園，到一塊歌劇院蛋糕</h2>
+            <p>台灣可能是世界上最北的可可產地之一。我們跟著可可農走進內埔的果園，看一顆可可果如何變成甜點櫃裡的那塊 Opéra。</p>
+            <span class="link-arrow">閱讀全文</span>
+          </div>
+        </a>
+
+        <div class="tabs reveal" role="tablist" aria-label="文章分類" data-target="#posts">
+          <button class="tab is-active" data-filter="all" role="tab" aria-selected="true">全部文章</button>
+          <button class="tab" data-filter="ingredient" role="tab" aria-selected="false">食材</button>
+          <button class="tab" data-filter="craft" role="tab" aria-selected="false">工藝</button>
+          <button class="tab" data-filter="pairing" role="tab" aria-selected="false">搭配</button>
+          <button class="tab" data-filter="news" role="tab" aria-selected="false">店舖消息</button>
+        </div>
+
+        <div class="grid-3" id="posts">
+          <a href="#" class="post reveal" data-category="ingredient" data-soon>
+            <div class="post__img"><img src="https://images.unsplash.com/photo-1569613562636-7492d9f77aed?auto=format&fit=crop&w=700&h=525&q=80" alt="新鮮草莓" loading="lazy"></div>
+            <div class="post-meta"><span>食材</span><time datetime="2026-11-20">2026.11.20</time></div>
+            <h3>草莓季開始了：我們如何挑選大湖草莓</h3>
+            <p>香氣、甜度與酸度，一顆適合做甜點的草莓，和適合直接吃的不一定一樣。</p>
+          </a>
+          <a href="#" class="post reveal" data-category="craft" data-soon>
+            <div class="post__img"><img src="https://images.unsplash.com/photo-1760445528687-3528e6e5ea73?auto=format&fit=crop&w=700&h=525&q=80" alt="融化的巧克力" loading="lazy"></div>
+            <div class="post-meta"><span>工藝</span><time datetime="2026-11-08">2026.11.08</time></div>
+            <h3>巧克力調溫的 31 度</h3>
+            <p>為什麼好的巧克力會「啪」一聲斷開？一切都藏在溫度曲線裡。</p>
+          </a>
+          <a href="#" class="post reveal" data-category="pairing" data-soon>
+            <div class="post__img"><img src="https://images.unsplash.com/photo-1541167760496-1628856ab772?auto=format&fit=crop&w=700&h=525&q=80" alt="拿鐵拉花" loading="lazy"></div>
+            <div class="post-meta"><span>搭配</span><time datetime="2026-10-25">2026.10.25</time></div>
+            <h3>咖啡師的私房搭配：甜點與咖啡的 5 種組合</h3>
+            <p>檸檬塔配淺焙衣索比亞、歌劇院配深焙曼特寧，風味的對話比你想像中更有趣。</p>
+          </a>
+          <a href="#" class="post reveal" data-category="craft" data-soon>
+            <div class="post__img"><img src="https://images.unsplash.com/photo-1588467850695-a898367ce465?auto=format&fit=crop&w=700&h=525&q=80" alt="麵粉、蛋與奶油" loading="lazy"></div>
+            <div class="post-meta"><span>工藝</span><time datetime="2026-10-10">2026.10.10</time></div>
+            <h3>奶油、麵粉與蛋：法式甜點的三個起點</h3>
+            <p>幾乎所有法式甜點都從這三樣食材開始，差別只在比例與手法。</p>
+          </a>
+          <a href="#" class="post reveal" data-category="news" data-soon>
+            <div class="post__img"><img src="https://images.unsplash.com/photo-1597528662465-55ece5734101?auto=format&fit=crop&w=700&h=525&q=80" alt="可頌與巧克力麵包" loading="lazy"></div>
+            <div class="post-meta"><span>店舖消息</span><time datetime="2026-09-28">2026.09.28</time></div>
+            <h3>週末限定：手作可頌與巧克力麵包登場</h3>
+            <p>每週六、日早上 12 點，限量 60 個，使用與泡芙相同的 AOP 發酵奶油。</p>
+          </a>
+          <a href="#" class="post reveal" data-category="pairing" data-soon>
+            <div class="post__img"><img src="https://images.unsplash.com/photo-1766242281361-cbc4e478f629?auto=format&fit=crop&w=700&h=525&q=80" alt="下午茶擺盤" loading="lazy"></div>
+            <div class="post-meta"><span>搭配</span><time datetime="2026-09-12">2026.09.12</time></div>
+            <h3>在家也能擺出好看的下午茶</h3>
+            <p>三個簡單原則：留白、色彩呼應、高低層次。帶甜點回家前不妨先讀一讀。</p>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__grid">
+      <div class="footer__brand">
+        <a href="index.html" class="logo logo--light"><span class="logo__main">ÉCLAT</span><span class="logo__sub">Dessert · Taipei</span></a>
+        <p>法式手工甜點工作室。<br>以當季風土，呈現每一口的閃耀時刻。</p>
+      </div>
+      <div>
+        <h4>探索</h4>
+        <ul>
+          <li><a href="about.html">品牌故事</a></li>
+          <li><a href="menu.html">甜點菜單</a></li>
+          <li><a href="cakes.html">蛋糕・禮盒</a></li>
+          <li><a href="journal.html">甜點日誌</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>門市</h4>
+        <ul>
+          <li>台北市大安區忠孝東路四段 216 巷 12 號</li>
+          <li>週二至週日 12:00 – 20:00</li>
+          <li><a href="tel:+886227710218">(02) 2771-0218</a></li>
+          <li><a href="contact.html">交通與預訂 →</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>電子報</h4>
+        <p>搶先收到季節新品與限定活動消息。</p>
+        <form class="newsletter" id="newsletter">
+          <input type="email" placeholder="您的 Email" aria-label="Email" required>
+          <button type="submit" aria-label="訂閱">→</button>
+        </form>
+        <div class="socials"><a href="#">Instagram</a><a href="#">Facebook</a><a href="#">LINE</a></div>
+      </div>
+    </div>
+    <div class="container footer__bottom">
+      <p>© <span id="year"></span> ÉCLAT Dessert 艾克拉甜點有限公司</p>
+      <p>Photos: Unsplash</p>
+    </div>
+  </footer>
+
+  <a href="#" class="to-top" id="toTop" aria-label="回到頂部">
+    <svg viewBox="0 0 24 24" width="18" height="18"><path d="M12 5l-7 7m7-7l7 7m-7-7v14" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+  </a>
+
+  <script src="script.js"></script>
+</body>
+</html>
